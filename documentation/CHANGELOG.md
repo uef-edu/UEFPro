@@ -1,5 +1,14 @@
 # Changelog
 
+## UEF Pro Icons 1.100 (chưa phát hành)
+
+- Thay logo cũ (chữ UEF có chân) bằng logo mới, lấy từ file vector gốc. Mã U+E000–E002 và U+E100–E102 giữ nguyên nhưng hiển thị logo mới.
+- Thêm logo chữ UEF bo góc và góc vuông (U+E003, U+E004).
+- Thêm icon, icon kèm tên và badge cho 11 ứng dụng: UEF ID, LMS, Workplace, WP, Đào tạo, LMS Sau đại học, Thư viện, Email, eOffice, SSO, Help.
+- Thêm shortcode, ví dụ `:lms:`.
+- Chuyển màu từ COLRv1 sang COLRv0; thêm bảng màu thứ hai với đỏ #EA0000.
+- Tên glyph đổi gạch nối thành gạch dưới; UPM đổi từ 1000 thành 4000 (cỡ hiển thị không đổi).
+
 ## 1.1.0
 
 - Thêm chữ số tabular (`tnum`) cho cả 9 weight, upright và italic.

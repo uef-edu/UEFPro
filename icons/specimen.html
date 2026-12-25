@@ -1,27 +1,29 @@
 <!doctype html>
-<html lang="vi"><meta charset="utf-8"><title>UEF Pro Icons</title>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>UEF Pro Icons</title>
 <style>
 @font-face{font-family:"UEF Pro Icons";src:url("../fonts/icons/UEFProIcons-Regular.woff2") format("woff2")}
 @font-face{font-family:"UEF Pro";src:url("../fonts/webfonts/UEFPro[wght].woff2") format("woff2");font-weight:100 900}
-body{font-family:"UEF Pro",system-ui,sans-serif;margin:40px;color:#0b1b3a}
-.i{font-family:"UEF Pro Icons";line-height:1.4}
-table{border-collapse:collapse}td,th{padding:10px 24px;text-align:left;border-bottom:1px solid #dde}
-code{background:#eef;padding:2px 6px;border-radius:4px}
-.dark{background:#003087;color:#fff;padding:12px 24px;display:inline-block;border-radius:8px}
+@font-palette-values --uef-guideline{font-family:"UEF Pro Icons";base-palette:1}
+body{font-family:"UEF Pro",system-ui,sans-serif;margin:40px auto;max-width:1100px;padding:0 20px;color:#12263a}
+h1,h2{color:#0077c0}h2{margin-top:48px}
+.i{font-family:"UEF Pro Icons";line-height:1.2}.big{font-size:88px}.logo{font-size:120px}.m{font-size:38px;color:#0077c0;white-space:nowrap}
+.set{display:flex;flex-wrap:wrap;gap:20px 28px}figure{margin:0;text-align:center;font-size:14px}
+figcaption{line-height:1.7}table{border-collapse:collapse}td,th{padding:8px 18px 8px 0;text-align:left;border-bottom:1px solid #d5e3ee}
+code{font-size:12px;background:#e8f3fa;padding:1px 5px;border-radius:4px}
+.dark{background:#0b1f33;color:#fff;padding:20px 24px;border-radius:12px}.red{background:#ed1c24;color:#fff;padding:12px 24px;border-radius:12px;display:inline-block}
 </style>
 <h1>UEF Pro Icons</h1>
-<p>Font phụ cho UEF Pro. Màu theo <code>color</code> của chữ (đơn sắc), hoặc màu thương hiệu (COLRv1, Chrome/Edge/Firefox).</p>
-<table>
-<tr><th>Mã</th><th>Đơn sắc</th><th>COLRv1 (màu)</th></tr>
-<tr><td>E000 / E100 logo VI</td><td class="i" style="font-size:60px">&#xE000;</td><td class="i" style="font-size:60px">&#xE100;</td></tr>
-<tr><td>E001 / E101 logo EN</td><td class="i" style="font-size:60px">&#xE001;</td><td class="i" style="font-size:60px">&#xE101;</td></tr>
-<tr><td>E002 / E102 mark</td><td class="i" style="font-size:60px">&#xE002;</td><td class="i" style="font-size:60px">&#xE102;</td></tr>
-<tr><td>E010 UEF ID</td><td class="i" style="font-size:40px">&#xE010;</td><td></td></tr>
-<tr><td>E011 LMS</td><td class="i" style="font-size:40px">&#xE011;</td><td></td></tr>
-<tr><td>E012 Workplace</td><td class="i" style="font-size:40px">&#xE012;</td><td></td></tr>
-</table>
-<h2>Trên nền tối</h2>
-<div class="dark i" style="font-size:60px">&#xE000; &#xE010; &#xE011; &#xE012;</div>
+<h2>Logo</h2><div class="set"><figure><span class="i logo">&#xE100;</span><figcaption>Logo tiếng Việt<br><code>E000</code> <code>E100</code></figcaption></figure><figure><span class="i logo">&#xE101;</span><figcaption>Logo tiếng Anh<br><code>E001</code> <code>E101</code></figcaption></figure><figure><span class="i logo">&#xE102;</span><figcaption>Mark, không tên trường<br><code>E002</code> <code>E102</code></figcaption></figure><figure><span class="i logo">&#xE103;</span><figcaption>Chữ UEF bo góc<br><code>E003</code> <code>E103</code></figcaption></figure><figure><span class="i logo">&#xE104;</span><figcaption>Chữ UEF góc vuông<br><code>E004</code> <code>E104</code></figcaption></figure></div>
+<h2>Icon ứng dụng</h2><div class="set"><figure><span class="i big" role="img" aria-label="UEF ID">&#xE120;</span><figcaption>UEF ID<br><code>E120</code> <code>:uefid:</code></figcaption></figure><figure><span class="i big" role="img" aria-label="LMS">&#xE121;</span><figcaption>LMS<br><code>E121</code> <code>:lms:</code></figcaption></figure><figure><span class="i big" role="img" aria-label="Workplace">&#xE122;</span><figcaption>Workplace<br><code>E122</code> <code>:workplace:</code></figcaption></figure><figure><span class="i big" role="img" aria-label="WP">&#xE123;</span><figcaption>WP<br><code>E123</code> <code>:wp:</code></figcaption></figure><figure><span class="i big" role="img" aria-label="Đào tạo">&#xE124;</span><figcaption>Đào tạo<br><code>E124</code> <code>:daotao:</code></figcaption></figure><figure><span class="i big" role="img" aria-label="LMS Sau đại học">&#xE125;</span><figcaption>LMS Sau đại học<br><code>E125</code> <code>:lmssdh:</code></figcaption></figure><figure><span class="i big" role="img" aria-label="Thư viện">&#xE126;</span><figcaption>Thư viện<br><code>E126</code> <code>:thuvien:</code></figcaption></figure><figure><span class="i big" role="img" aria-label="Email">&#xE127;</span><figcaption>Email<br><code>E127</code> <code>:email:</code></figcaption></figure><figure><span class="i big" role="img" aria-label="eOffice">&#xE128;</span><figcaption>eOffice<br><code>E128</code> <code>:eoffice:</code></figcaption></figure><figure><span class="i big" role="img" aria-label="SSO">&#xE129;</span><figcaption>SSO<br><code>E129</code> <code>:sso:</code></figcaption></figure><figure><span class="i big" role="img" aria-label="Help">&#xE12A;</span><figcaption>Help<br><code>E12A</code> <code>:help:</code></figcaption></figure></div>
+<h2>Đủ các dạng</h2><div style="overflow-x:auto"><table><tr><th>Ứng dụng<th>Đơn sắc<th>Màu<th>Icon kèm tên<th>Badge<th>Mã</tr><tr><td>UEF ID</td><td class="i m">&#xE020;</td><td class="i m">&#xE120;</td><td class="i m">&#xE130;</td><td class="i m">&#xE010;</td><td><code>E020</code> <code>E120</code> <code>E130</code> <code>E010</code></td></tr><tr><td>LMS</td><td class="i m">&#xE021;</td><td class="i m">&#xE121;</td><td class="i m">&#xE131;</td><td class="i m">&#xE011;</td><td><code>E021</code> <code>E121</code> <code>E131</code> <code>E011</code></td></tr><tr><td>Workplace</td><td class="i m">&#xE022;</td><td class="i m">&#xE122;</td><td class="i m">&#xE132;</td><td class="i m">&#xE012;</td><td><code>E022</code> <code>E122</code> <code>E132</code> <code>E012</code></td></tr><tr><td>WP</td><td class="i m">&#xE023;</td><td class="i m">&#xE123;</td><td class="i m">&#xE133;</td><td class="i m">&#xE013;</td><td><code>E023</code> <code>E123</code> <code>E133</code> <code>E013</code></td></tr><tr><td>Đào tạo</td><td class="i m">&#xE024;</td><td class="i m">&#xE124;</td><td class="i m">&#xE134;</td><td class="i m">&#xE014;</td><td><code>E024</code> <code>E124</code> <code>E134</code> <code>E014</code></td></tr><tr><td>LMS Sau đại học</td><td class="i m">&#xE025;</td><td class="i m">&#xE125;</td><td class="i m">&#xE135;</td><td class="i m">&#xE015;</td><td><code>E025</code> <code>E125</code> <code>E135</code> <code>E015</code></td></tr><tr><td>Thư viện</td><td class="i m">&#xE026;</td><td class="i m">&#xE126;</td><td class="i m">&#xE136;</td><td class="i m">&#xE016;</td><td><code>E026</code> <code>E126</code> <code>E136</code> <code>E016</code></td></tr><tr><td>Email</td><td class="i m">&#xE027;</td><td class="i m">&#xE127;</td><td class="i m">&#xE137;</td><td class="i m">&#xE017;</td><td><code>E027</code> <code>E127</code> <code>E137</code> <code>E017</code></td></tr><tr><td>eOffice</td><td class="i m">&#xE028;</td><td class="i m">&#xE128;</td><td class="i m">&#xE138;</td><td class="i m">&#xE018;</td><td><code>E028</code> <code>E128</code> <code>E138</code> <code>E018</code></td></tr><tr><td>SSO</td><td class="i m">&#xE029;</td><td class="i m">&#xE129;</td><td class="i m">&#xE139;</td><td class="i m">&#xE019;</td><td><code>E029</code> <code>E129</code> <code>E139</code> <code>E019</code></td></tr><tr><td>Help</td><td class="i m">&#xE02A;</td><td class="i m">&#xE12A;</td><td class="i m">&#xE13A;</td><td class="i m">&#xE01A;</td><td><code>E02A</code> <code>E12A</code> <code>E13A</code> <code>E01A</code></td></tr></table></div>
+<h2>Cỡ nhỏ: 16, 20, 24, 32, 48 px</h2><div class="i" style="font-size:16px;line-height:1.5">&#xE120; &#xE121; &#xE122; &#xE123; &#xE124; &#xE125; &#xE126; &#xE127; &#xE128; &#xE129; &#xE12A;</div><div class="i" style="font-size:20px;line-height:1.5">&#xE120; &#xE121; &#xE122; &#xE123; &#xE124; &#xE125; &#xE126; &#xE127; &#xE128; &#xE129; &#xE12A;</div><div class="i" style="font-size:24px;line-height:1.5">&#xE120; &#xE121; &#xE122; &#xE123; &#xE124; &#xE125; &#xE126; &#xE127; &#xE128; &#xE129; &#xE12A;</div><div class="i" style="font-size:32px;line-height:1.5">&#xE120; &#xE121; &#xE122; &#xE123; &#xE124; &#xE125; &#xE126; &#xE127; &#xE128; &#xE129; &#xE12A;</div><div class="i" style="font-size:48px;line-height:1.5">&#xE120; &#xE121; &#xE122; &#xE123; &#xE124; &#xE125; &#xE126; &#xE127; &#xE128; &#xE129; &#xE12A;</div>
+<h2>Nền tối và nền đỏ</h2>
+<div class="dark i" style="font-size:44px">&#xE120; &#xE121; &#xE122; &#xE123; &#xE124; &#xE125; &#xE126; &#xE127; &#xE128; &#xE129; &#xE12A;<br>&#xE020; &#xE021; &#xE022; &#xE023; &#xE024; &#xE025; &#xE026; &#xE027; &#xE028; &#xE029; &#xE02A;</div><br>
+<div class="red i" style="font-size:110px">&#xE000;</div>
 <h2>Cùng dòng với chữ</h2>
-<p style="font-size:24px">Đăng nhập bằng <span class="i" aria-label="UEF ID" role="img">&#xE010;</span> để vào <span class="i" aria-label="LMS" role="img">&#xE011;</span> hoặc <span class="i" aria-label="Workplace" role="img">&#xE012;</span>.</p>
+<p style="font-size:24px">Đăng nhập <span class="i">&#xE120;</span> UEF ID để vào <span class="i">&#xE121;</span> LMS hoặc <span class="i">&#xE122;</span> Workplace, gặp lỗi thì hỏi <span class="i">&#xE12A;</span> Help.</p>
+<h2>Shortcode</h2>
+<p class="i" style="font-size:40px">:lms: :thuvien: :email: :sso: :uef:</p>
+<h2>Đỏ theo quy chuẩn (#EA0000), bảng màu 1</h2>
+<p class="i" style="font-size:64px;font-palette:--uef-guideline">&#xE102; &#xE120; &#xE121; &#xE12A;</p>
 </html>
