@@ -37,6 +37,8 @@ Các file `icons/svg/uef-*` còn lại là logo gốc từ bộ nhận diện c�
 4. Build lại, rồi xem `git status`: SVG của các ứng dụng cũ không được đổi. Mở `icons/specimen.html` và xem icon mới ở cỡ 16, 20, 24 px trên nền sáng và nền tối.
 5. Cập nhật bảng trong `README.md`, `documentation/UEF-ICONS-GUIDE.md` và `documentation/CHANGELOG.md`.
 
+Hình trong `README.md` và hướng dẫn phải dùng địa chỉ đầy đủ `https://uef-edu.github.io/UEFPro/...`, không dùng đường dẫn tương đối, vì máy chủ ảnh mặc định của GitHub hay lỗi 503. Địa chỉ này là GitHub Pages lấy từ `main`, nên hình mới chỉ hiện sau khi merge. Đặt cỡ hình bằng `width`; dùng `height` thì GitHub co hình lại trong bảng.
+
 ## Sửa font chữ UEF Pro
 
 Xem phần "Build font" trong [README.md](README.md). CI chỉ kiểm tra font chữ, không kiểm tra font icon.
