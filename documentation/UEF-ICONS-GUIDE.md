@@ -130,6 +130,9 @@ Màu nền ô icon; hình luôn màu trắng:
 
 ## Quy tắc chung
 
+> [!WARNING]
+> Logo không kèm tên trường (`uef-mark-color.svg`, class `uef-mark`) chưa được phòng Truyền thông xác nhận. Quy chuẩn nhận diện (trang 9–10) yêu cầu giữ đủ chi tiết của logo và xếp việc tự bỏ chi tiết vào các trường hợp dùng sai. Khi dùng mới, hãy chọn bản có tên trường: `uef-vi-color.svg` hoặc `uef-en-color.svg`.
+
 - Icon chỉ dùng màu có trong ba bảng trên; logo chỉ dùng các bản có sẵn.
 - Không xoay, thêm bóng, thêm viền hoặc cắt ghép icon và logo.
 - Không dùng đỏ của logo cho icon ứng dụng: đỏ và xanh UEF sáng ngang nhau nên đặt cạnh nhau bị chói.
@@ -152,6 +155,7 @@ Dự án nào dùng icon này thì chép đoạn dưới vào `AGENTS.md` hoặc
 - Giữ bảng màu dự án đang dùng. Chưa có thì dùng bảng mặc định, không thêm class màu.
 - Cỡ ô icon = 0,8 × `font-size`, nhỏ nhất 16 px.
 - Không vẽ lại icon và logo, không dùng màu ngoài các bảng màu của bộ icon. Logo UEF trên nền tối dùng `uef-vi-panel.svg` hoặc `uef-en-panel.svg`.
+- Khi thêm logo UEF mới, dùng bản có tên trường. Không dùng `uef-mark` hay `uef-mark-color.svg` khi phòng Truyền thông chưa xác nhận.
 ```
 
 Cần sửa chính bộ icon thì đọc [AGENTS.md](../AGENTS.md).

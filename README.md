@@ -86,6 +86,9 @@ Font phụ [UEFProIcons-Regular](fonts/icons) chứa logo UEF mới, icon ứng 
 
 Theo quy chuẩn nhận diện, trên nền tối hoặc hoa văn cần đặt logo trong khung trắng bo góc: dùng [uef-vi-panel.svg](icons/svg/uef-vi-panel.svg), [uef-en-panel.svg](icons/svg/uef-en-panel.svg). Bản trắng ([Việt](icons/svg/uef-vi-white.svg), [Anh](icons/svg/uef-en-white.svg)) dùng trên nền đỏ. Logo chữ UEF không thay logo chính trên văn bản hành chính, bằng cấp, giấy tờ pháp lý.
 
+> [!WARNING]
+> Bản không kèm tên trường (U+E102 / U+E002, `uef-mark-color.svg`) chưa được phòng Truyền thông xác nhận. Quy chuẩn nhận diện (trang 9–10) yêu cầu giữ đủ chi tiết của logo và xếp việc tự bỏ chi tiết vào các trường hợp dùng sai. Khi dùng mới, hãy chọn bản có tên trường.
+
 ### Icon ứng dụng
 
 | Ứng dụng | Icon | Icon kèm tên | Badge | Mã icon (màu / đơn sắc) | Mã icon kèm tên | Mã badge | Shortcode |
