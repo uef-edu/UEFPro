@@ -1,0 +1,83 @@
+/* UEF Pro Icons 1.100. Sinh tự động bởi icons/export_web.py, đừng sửa tay.
+   Hướng dẫn: documentation/UEF-ICONS-GUIDE.md */
+@font-face {
+  font-family: "UEF Pro Icons";
+  src: url("UEFProIcons-Regular.woff2") format("woff2");
+  font-display: block;
+}
+
+/* Bảng màu: thêm class vào icon hoặc vào thẻ cha bất kỳ (kể cả body). Không thêm gì là theo nhóm. */
+@font-palette-values --uef-cool { font-family: "UEF Pro Icons"; base-palette: 2; }
+@font-palette-values --uef-vivid { font-family: "UEF Pro Icons"; base-palette: 3; }
+.uef-icons-group { font-palette: normal; }
+.uef-icons-cool { font-palette: --uef-cool; }
+.uef-icons-vivid { font-palette: --uef-vivid; }
+
+/* Shortcode như :lms: cần ligature, nên không giãn chữ và không đổi hoa thường. */
+.uef-icon {
+  font-family: "UEF Pro Icons";
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+/* Logo màu; thêm uef-mono để logo theo màu chữ */
+.uef-logo-vi::before { content: "\E100"; }
+.uef-mono.uef-logo-vi::before { content: "\E000"; }
+.uef-logo-en::before { content: "\E101"; }
+.uef-mono.uef-logo-en::before { content: "\E001"; }
+.uef-mark::before { content: "\E102"; }
+.uef-mono.uef-mark::before { content: "\E002"; }
+.uef-wordmark-round::before { content: "\E103"; }
+.uef-mono.uef-wordmark-round::before { content: "\E003"; }
+.uef-wordmark-sharp::before { content: "\E104"; }
+.uef-mono.uef-wordmark-sharp::before { content: "\E004"; }
+
+/* Ứng dụng: icon, icon đơn sắc, icon kèm tên, badge */
+.uef-app-uef-id::before { content: "\E120"; }
+.uef-mono.uef-app-uef-id::before { content: "\E020"; }
+.uef-lockup-uef-id::before { content: "\E130"; }
+.uef-badge-uef-id::before { content: "\E010"; }
+.uef-app-lms::before { content: "\E121"; }
+.uef-mono.uef-app-lms::before { content: "\E021"; }
+.uef-lockup-lms::before { content: "\E131"; }
+.uef-badge-lms::before { content: "\E011"; }
+.uef-app-workplace::before { content: "\E122"; }
+.uef-mono.uef-app-workplace::before { content: "\E022"; }
+.uef-lockup-workplace::before { content: "\E132"; }
+.uef-badge-workplace::before { content: "\E012"; }
+.uef-app-wp::before { content: "\E123"; }
+.uef-mono.uef-app-wp::before { content: "\E023"; }
+.uef-lockup-wp::before { content: "\E133"; }
+.uef-badge-wp::before { content: "\E013"; }
+.uef-app-dao-tao::before { content: "\E124"; }
+.uef-mono.uef-app-dao-tao::before { content: "\E024"; }
+.uef-lockup-dao-tao::before { content: "\E134"; }
+.uef-badge-dao-tao::before { content: "\E014"; }
+.uef-app-lms-sdh::before { content: "\E125"; }
+.uef-mono.uef-app-lms-sdh::before { content: "\E025"; }
+.uef-lockup-lms-sdh::before { content: "\E135"; }
+.uef-badge-lms-sdh::before { content: "\E015"; }
+.uef-app-thu-vien::before { content: "\E126"; }
+.uef-mono.uef-app-thu-vien::before { content: "\E026"; }
+.uef-lockup-thu-vien::before { content: "\E136"; }
+.uef-badge-thu-vien::before { content: "\E016"; }
+.uef-app-email::before { content: "\E127"; }
+.uef-mono.uef-app-email::before { content: "\E027"; }
+.uef-lockup-email::before { content: "\E137"; }
+.uef-badge-email::before { content: "\E017"; }
+.uef-app-eoffice::before { content: "\E128"; }
+.uef-mono.uef-app-eoffice::before { content: "\E028"; }
+.uef-lockup-eoffice::before { content: "\E138"; }
+.uef-badge-eoffice::before { content: "\E018"; }
+.uef-app-sso::before { content: "\E129"; }
+.uef-mono.uef-app-sso::before { content: "\E029"; }
+.uef-lockup-sso::before { content: "\E139"; }
+.uef-badge-sso::before { content: "\E019"; }
+.uef-app-help::before { content: "\E12A"; }
+.uef-mono.uef-app-help::before { content: "\E02A"; }
+.uef-lockup-help::before { content: "\E13A"; }
+.uef-badge-help::before { content: "\E01A"; }

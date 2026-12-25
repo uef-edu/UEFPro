@@ -90,40 +90,54 @@ Theo quy chuẩn nhận diện, trên nền tối hoặc hoa văn cần đặt l
 
 | Ứng dụng | Icon | Icon kèm tên | Badge | Mã icon (màu / đơn sắc) | Mã icon kèm tên | Mã badge | Shortcode |
 |---|---|---|---|---|---|---|---|
-| UEF ID | <img src="icons/svg/app-uef-id.svg" height="40" alt="UEF ID"> | <img src="icons/svg/lockup-uef-id.svg" height="32" alt="UEF ID"> | <img src="icons/svg/badge-uef-id.svg" height="26" alt="UEF ID"> | U+E120 / U+E020 | U+E130 / U+E030 | U+E010 | `:uefid:` |
-| LMS | <img src="icons/svg/app-lms.svg" height="40" alt="LMS"> | <img src="icons/svg/lockup-lms.svg" height="32" alt="LMS"> | <img src="icons/svg/badge-lms.svg" height="26" alt="LMS"> | U+E121 / U+E021 | U+E131 / U+E031 | U+E011 | `:lms:` |
-| Workplace | <img src="icons/svg/app-workplace.svg" height="40" alt="Workplace"> | <img src="icons/svg/lockup-workplace.svg" height="32" alt="Workplace"> | <img src="icons/svg/badge-workplace.svg" height="26" alt="Workplace"> | U+E122 / U+E022 | U+E132 / U+E032 | U+E012 | `:workplace:` |
-| WP | <img src="icons/svg/app-wp.svg" height="40" alt="WP"> | <img src="icons/svg/lockup-wp.svg" height="32" alt="WP"> | <img src="icons/svg/badge-wp.svg" height="26" alt="WP"> | U+E123 / U+E023 | U+E133 / U+E033 | U+E013 | `:wp:` |
-| Đào tạo | <img src="icons/svg/app-dao-tao.svg" height="40" alt="Đào tạo"> | <img src="icons/svg/lockup-dao-tao.svg" height="32" alt="Đào tạo"> | <img src="icons/svg/badge-dao-tao.svg" height="26" alt="Đào tạo"> | U+E124 / U+E024 | U+E134 / U+E034 | U+E014 | `:daotao:` |
-| LMS Sau đại học | <img src="icons/svg/app-lms-sdh.svg" height="40" alt="LMS Sau đại học"> | <img src="icons/svg/lockup-lms-sdh.svg" height="32" alt="LMS Sau đại học"> | <img src="icons/svg/badge-lms-sdh.svg" height="26" alt="LMS Sau đại học"> | U+E125 / U+E025 | U+E135 / U+E035 | U+E015 | `:lmssdh:` |
-| Thư viện | <img src="icons/svg/app-thu-vien.svg" height="40" alt="Thư viện"> | <img src="icons/svg/lockup-thu-vien.svg" height="32" alt="Thư viện"> | <img src="icons/svg/badge-thu-vien.svg" height="26" alt="Thư viện"> | U+E126 / U+E026 | U+E136 / U+E036 | U+E016 | `:thuvien:` |
-| Email | <img src="icons/svg/app-email.svg" height="40" alt="Email"> | <img src="icons/svg/lockup-email.svg" height="32" alt="Email"> | <img src="icons/svg/badge-email.svg" height="26" alt="Email"> | U+E127 / U+E027 | U+E137 / U+E037 | U+E017 | `:email:` |
-| eOffice | <img src="icons/svg/app-eoffice.svg" height="40" alt="eOffice"> | <img src="icons/svg/lockup-eoffice.svg" height="32" alt="eOffice"> | <img src="icons/svg/badge-eoffice.svg" height="26" alt="eOffice"> | U+E128 / U+E028 | U+E138 / U+E038 | U+E018 | `:eoffice:` |
-| SSO | <img src="icons/svg/app-sso.svg" height="40" alt="SSO"> | <img src="icons/svg/lockup-sso.svg" height="32" alt="SSO"> | <img src="icons/svg/badge-sso.svg" height="26" alt="SSO"> | U+E129 / U+E029 | U+E139 / U+E039 | U+E019 | `:sso:` |
-| Help | <img src="icons/svg/app-help.svg" height="40" alt="Help"> | <img src="icons/svg/lockup-help.svg" height="32" alt="Help"> | <img src="icons/svg/badge-help.svg" height="26" alt="Help"> | U+E12A / U+E02A | U+E13A / U+E03A | U+E01A | `:help:` |
+| UEF ID | <img src="icons/svg/app-uef-id.svg" height="40" alt="UEF ID"> | <picture><source media="(prefers-color-scheme: dark)" srcset="icons/svg/lockup-uef-id-white.svg"><img src="icons/svg/lockup-uef-id.svg" height="32" alt="UEF ID"></picture> | <img src="icons/svg/badge-uef-id.svg" height="26" alt="UEF ID"> | U+E120 / U+E020 | U+E130 / U+E030 | U+E010 | `:uefid:` |
+| LMS | <img src="icons/svg/app-lms.svg" height="40" alt="LMS"> | <picture><source media="(prefers-color-scheme: dark)" srcset="icons/svg/lockup-lms-white.svg"><img src="icons/svg/lockup-lms.svg" height="32" alt="LMS"></picture> | <img src="icons/svg/badge-lms.svg" height="26" alt="LMS"> | U+E121 / U+E021 | U+E131 / U+E031 | U+E011 | `:lms:` |
+| Workplace | <img src="icons/svg/app-workplace.svg" height="40" alt="Workplace"> | <picture><source media="(prefers-color-scheme: dark)" srcset="icons/svg/lockup-workplace-white.svg"><img src="icons/svg/lockup-workplace.svg" height="32" alt="Workplace"></picture> | <img src="icons/svg/badge-workplace.svg" height="26" alt="Workplace"> | U+E122 / U+E022 | U+E132 / U+E032 | U+E012 | `:workplace:` |
+| WP | <img src="icons/svg/app-wp.svg" height="40" alt="WP"> | <picture><source media="(prefers-color-scheme: dark)" srcset="icons/svg/lockup-wp-white.svg"><img src="icons/svg/lockup-wp.svg" height="32" alt="WP"></picture> | <img src="icons/svg/badge-wp.svg" height="26" alt="WP"> | U+E123 / U+E023 | U+E133 / U+E033 | U+E013 | `:wp:` |
+| Đào tạo | <img src="icons/svg/app-dao-tao.svg" height="40" alt="Đào tạo"> | <picture><source media="(prefers-color-scheme: dark)" srcset="icons/svg/lockup-dao-tao-white.svg"><img src="icons/svg/lockup-dao-tao.svg" height="32" alt="Đào tạo"></picture> | <img src="icons/svg/badge-dao-tao.svg" height="26" alt="Đào tạo"> | U+E124 / U+E024 | U+E134 / U+E034 | U+E014 | `:daotao:` |
+| LMS Sau đại học | <img src="icons/svg/app-lms-sdh.svg" height="40" alt="LMS Sau đại học"> | <picture><source media="(prefers-color-scheme: dark)" srcset="icons/svg/lockup-lms-sdh-white.svg"><img src="icons/svg/lockup-lms-sdh.svg" height="32" alt="LMS Sau đại học"></picture> | <img src="icons/svg/badge-lms-sdh.svg" height="26" alt="LMS Sau đại học"> | U+E125 / U+E025 | U+E135 / U+E035 | U+E015 | `:lmssdh:` |
+| Thư viện | <img src="icons/svg/app-thu-vien.svg" height="40" alt="Thư viện"> | <picture><source media="(prefers-color-scheme: dark)" srcset="icons/svg/lockup-thu-vien-white.svg"><img src="icons/svg/lockup-thu-vien.svg" height="32" alt="Thư viện"></picture> | <img src="icons/svg/badge-thu-vien.svg" height="26" alt="Thư viện"> | U+E126 / U+E026 | U+E136 / U+E036 | U+E016 | `:thuvien:` |
+| Email | <img src="icons/svg/app-email.svg" height="40" alt="Email"> | <picture><source media="(prefers-color-scheme: dark)" srcset="icons/svg/lockup-email-white.svg"><img src="icons/svg/lockup-email.svg" height="32" alt="Email"></picture> | <img src="icons/svg/badge-email.svg" height="26" alt="Email"> | U+E127 / U+E027 | U+E137 / U+E037 | U+E017 | `:email:` |
+| eOffice | <img src="icons/svg/app-eoffice.svg" height="40" alt="eOffice"> | <picture><source media="(prefers-color-scheme: dark)" srcset="icons/svg/lockup-eoffice-white.svg"><img src="icons/svg/lockup-eoffice.svg" height="32" alt="eOffice"></picture> | <img src="icons/svg/badge-eoffice.svg" height="26" alt="eOffice"> | U+E128 / U+E028 | U+E138 / U+E038 | U+E018 | `:eoffice:` |
+| SSO | <img src="icons/svg/app-sso.svg" height="40" alt="SSO"> | <picture><source media="(prefers-color-scheme: dark)" srcset="icons/svg/lockup-sso-white.svg"><img src="icons/svg/lockup-sso.svg" height="32" alt="SSO"></picture> | <img src="icons/svg/badge-sso.svg" height="26" alt="SSO"> | U+E129 / U+E029 | U+E139 / U+E039 | U+E019 | `:sso:` |
+| Help | <img src="icons/svg/app-help.svg" height="40" alt="Help"> | <picture><source media="(prefers-color-scheme: dark)" srcset="icons/svg/lockup-help-white.svg"><img src="icons/svg/lockup-help.svg" height="32" alt="Help"></picture> | <img src="icons/svg/badge-help.svg" height="26" alt="Help"> | U+E12A / U+E02A | U+E13A / U+E03A | U+E01A | `:help:` |
 
-Màu nền chia theo nhóm: xanh cho học tập, trắng viền xanh cho công việc, đỏ cho tài khoản và hỗ trợ. Đây là đề xuất thiết kế, chưa thuộc bộ nhận diện chính thức của trường.
+### Ba bảng màu
 
-```css
-@font-face { font-family: "UEF Pro Icons"; src: url("UEFProIcons-Regular.woff2") format("woff2"); }
-.uef-icon { font-family: "UEF Pro Icons"; }
-```
+| Bảng màu | Icon | Class CSS | Thư mục SVG |
+|---|---|---|---|
+| **Theo nhóm** (mặc định) | <img src="icons/svg/app-dao-tao.svg" height="36" alt="Đào tạo"> <img src="icons/svg/app-lms.svg" height="36" alt="LMS"> <img src="icons/svg/app-thu-vien.svg" height="36" alt="Thư viện"> <img src="icons/svg/app-workplace.svg" height="36" alt="Workplace"> <img src="icons/svg/app-email.svg" height="36" alt="Email"> <img src="icons/svg/app-eoffice.svg" height="36" alt="eOffice"> <img src="icons/svg/app-uef-id.svg" height="36" alt="UEF ID"> <img src="icons/svg/app-help.svg" height="36" alt="Help"> | không cần | `icons/svg/` |
+| **Tông lạnh**, mỗi app một màu | <img src="icons/svg/cool/app-dao-tao.svg" height="36" alt="Đào tạo"> <img src="icons/svg/cool/app-lms.svg" height="36" alt="LMS"> <img src="icons/svg/cool/app-thu-vien.svg" height="36" alt="Thư viện"> <img src="icons/svg/cool/app-workplace.svg" height="36" alt="Workplace"> <img src="icons/svg/cool/app-email.svg" height="36" alt="Email"> <img src="icons/svg/cool/app-eoffice.svg" height="36" alt="eOffice"> <img src="icons/svg/cool/app-uef-id.svg" height="36" alt="UEF ID"> <img src="icons/svg/cool/app-help.svg" height="36" alt="Help"> | `uef-icons-cool` | `icons/svg/cool/` |
+| **Nhiều sắc**, mỗi app một màu | <img src="icons/svg/vivid/app-dao-tao.svg" height="36" alt="Đào tạo"> <img src="icons/svg/vivid/app-lms.svg" height="36" alt="LMS"> <img src="icons/svg/vivid/app-thu-vien.svg" height="36" alt="Thư viện"> <img src="icons/svg/vivid/app-workplace.svg" height="36" alt="Workplace"> <img src="icons/svg/vivid/app-email.svg" height="36" alt="Email"> <img src="icons/svg/vivid/app-eoffice.svg" height="36" alt="eOffice"> <img src="icons/svg/vivid/app-uef-id.svg" height="36" alt="UEF ID"> <img src="icons/svg/vivid/app-help.svg" height="36" alt="Help"> | `uef-icons-vivid` | `icons/svg/vivid/` |
+
+Mặc định màu chia theo nhóm: xanh UEF cho học tập, teal của Workplace cho công việc, xanh đậm cho tài khoản và hỗ trợ. Ba cặp dùng chung một hình: LMS và LMS Sau đại học, Workplace và WP, UEF ID và SSO; vì vậy luôn để tên cạnh icon.
+
+Bộ icon và các màu ngoài xanh UEF là đề xuất thiết kế, chưa thuộc bộ nhận diện chính thức của trường.
+
+### Cách dùng
+
+Chép `uef-icons.css` và `UEFProIcons-Regular.woff2` từ [fonts/icons](fonts/icons) vào dự án, rồi:
+
 ```html
-<span class="uef-icon" role="img" aria-label="LMS">&#xE121;</span>
-<span class="uef-icon" role="img" aria-label="LMS">:lms:</span>
+<link rel="stylesheet" href="uef-icons.css">
+<span class="uef-icon uef-app-lms" aria-hidden="true"></span> LMS
 ```
 
-Bảng màu mặc định dùng đỏ `#ED1C24` theo file logo gốc. Bảng màu 1 dùng đỏ `#EA0000` ghi trong tài liệu quy chuẩn:
+**[Hướng dẫn đầy đủ cho dev, designer và AI agent](documentation/UEF-ICONS-GUIDE.md)**. Dữ liệu cho máy đọc: [icons/icons.json](icons/icons.json).
+
+Logo mặc định dùng đỏ `#ED1C24` theo file logo gốc. Muốn dùng đỏ `#EA0000` ghi trong tài liệu quy chuẩn:
 
 ```css
-@font-palette-values --uef-guideline { font-family: "UEF Pro Icons"; base-palette: 1; }
-.uef-icon { font-palette: --uef-guideline; }
+@font-palette-values --uef-guideline { font-family: "UEF Pro Icons"; override-colors: 0 #EA0000; }
+.logo { font-palette: --uef-guideline; }
 ```
 
-Build lại: `python icons/build_icons.py`, rồi `python icons/export_svgs.py` để xuất SVG (cần `fonttools`, `brotli` và `skia-pathops`). Nguồn logo ở [icons/svg](icons/svg). Logo UEF là nhãn hiệu của UEF; chỉ dùng theo quy định nhận diện thương hiệu của trường.
+Build lại: chạy lần lượt `icons/build_icons.py`, `icons/export_svgs.py`, `icons/export_web.py` (cần `fonttools`, `brotli` và `skia-pathops`); chi tiết trong [AGENTS.md](AGENTS.md). Nguồn logo ở [icons/svg](icons/svg). Logo UEF là nhãn hiệu của UEF; chỉ dùng theo quy định nhận diện thương hiệu của trường.
 
 ## Tài liệu
 
+- [Hướng dẫn dùng UEF Pro Icons cho dev, designer và AI agent](documentation/UEF-ICONS-GUIDE.md)
+- [AGENTS.md: cách sửa bộ icon và quy tắc cho AI agent](AGENTS.md)
 - [Đánh giá đưa logo UEF và icon sản phẩm (UEF ID, LMS, Workplace) vào font](documentation/UEF-ICONS-FEASIBILITY.md)
 
 ## Giấy phép

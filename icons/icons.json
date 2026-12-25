@@ -1,0 +1,505 @@
+{
+  "name": "UEF Pro Icons",
+  "version": "1.100",
+  "guide": "documentation/UEF-ICONS-GUIDE.md",
+  "files": {
+    "woff2": "fonts/icons/UEFProIcons-Regular.woff2",
+    "ttf": "fonts/icons/UEFProIcons-Regular.ttf",
+    "css": "fonts/icons/uef-icons.css"
+  },
+  "palettes": [
+    {
+      "id": "group",
+      "name": "Theo nhóm (mặc định)",
+      "index": 0,
+      "class": "uef-icons-group",
+      "svgFolder": "icons/svg/",
+      "default": true
+    },
+    {
+      "id": "cool",
+      "name": "Mỗi app một màu, tông lạnh",
+      "index": 2,
+      "class": "uef-icons-cool",
+      "svgFolder": "icons/svg/cool/",
+      "default": false
+    },
+    {
+      "id": "vivid",
+      "name": "Mỗi app một màu, nhiều sắc",
+      "index": 3,
+      "class": "uef-icons-vivid",
+      "svgFolder": "icons/svg/vivid/",
+      "default": false
+    }
+  ],
+  "groups": [
+    {
+      "id": "study",
+      "name": "Học tập",
+      "color": "#0077C0"
+    },
+    {
+      "id": "work",
+      "name": "Công việc",
+      "color": "#0E7C86"
+    },
+    {
+      "id": "account",
+      "name": "Tài khoản, hỗ trợ",
+      "color": "#0A3D73"
+    }
+  ],
+  "logos": [
+    {
+      "id": "logo-vi",
+      "name": "Logo UEF kèm tên trường tiếng Việt",
+      "codepoints": {
+        "color": "U+E100",
+        "mono": "U+E000"
+      },
+      "class": "uef-icon uef-logo-vi",
+      "svg": "icons/svg/uef-vi-color.svg"
+    },
+    {
+      "id": "logo-en",
+      "name": "Logo UEF kèm tên trường tiếng Anh",
+      "codepoints": {
+        "color": "U+E101",
+        "mono": "U+E001"
+      },
+      "class": "uef-icon uef-logo-en",
+      "svg": "icons/svg/uef-en-color.svg"
+    },
+    {
+      "id": "mark",
+      "name": "Biểu tượng và chữ UEF, không kèm tên trường",
+      "codepoints": {
+        "color": "U+E102",
+        "mono": "U+E002"
+      },
+      "class": "uef-icon uef-mark",
+      "svg": "icons/svg/uef-mark-color.svg"
+    },
+    {
+      "id": "wordmark-round",
+      "name": "Logo chữ UEF, bo góc",
+      "codepoints": {
+        "color": "U+E103",
+        "mono": "U+E003"
+      },
+      "class": "uef-icon uef-wordmark-round",
+      "svg": "icons/svg/uef-wordmark-round.svg"
+    },
+    {
+      "id": "wordmark-sharp",
+      "name": "Logo chữ UEF, góc vuông",
+      "codepoints": {
+        "color": "U+E104",
+        "mono": "U+E004"
+      },
+      "class": "uef-icon uef-wordmark-sharp",
+      "svg": "icons/svg/uef-wordmark-sharp.svg"
+    }
+  ],
+  "logoShortcode": ":uef:",
+  "apps": [
+    {
+      "id": "uef-id",
+      "name": "UEF ID",
+      "group": "account",
+      "sameDrawingAs": [
+        "sso"
+      ],
+      "shortcode": ":uefid:",
+      "codepoints": {
+        "icon": "U+E120",
+        "iconMono": "U+E020",
+        "lockup": "U+E130",
+        "lockupMono": "U+E030",
+        "badge": "U+E010"
+      },
+      "classes": {
+        "icon": "uef-icon uef-app-uef-id",
+        "iconMono": "uef-icon uef-mono uef-app-uef-id",
+        "lockup": "uef-icon uef-lockup-uef-id",
+        "badge": "uef-icon uef-badge-uef-id"
+      },
+      "svg": {
+        "icon": "app-uef-id.svg",
+        "lockup": "lockup-uef-id.svg",
+        "lockupOnDark": "lockup-uef-id-white.svg",
+        "badge": "badge-uef-id.svg"
+      },
+      "tileColor": {
+        "group": "#0A3D73",
+        "cool": "#0A3D73",
+        "vivid": "#0A3D73"
+      },
+      "paletteEntries": {
+        "tile": 3,
+        "detail": 4
+      }
+    },
+    {
+      "id": "lms",
+      "name": "LMS",
+      "group": "study",
+      "sameDrawingAs": [
+        "lms-sdh"
+      ],
+      "shortcode": ":lms:",
+      "codepoints": {
+        "icon": "U+E121",
+        "iconMono": "U+E021",
+        "lockup": "U+E131",
+        "lockupMono": "U+E031",
+        "badge": "U+E011"
+      },
+      "classes": {
+        "icon": "uef-icon uef-app-lms",
+        "iconMono": "uef-icon uef-mono uef-app-lms",
+        "lockup": "uef-icon uef-lockup-lms",
+        "badge": "uef-icon uef-badge-lms"
+      },
+      "svg": {
+        "icon": "app-lms.svg",
+        "lockup": "lockup-lms.svg",
+        "lockupOnDark": "lockup-lms-white.svg",
+        "badge": "badge-lms.svg"
+      },
+      "tileColor": {
+        "group": "#0077C0",
+        "cool": "#0077C0",
+        "vivid": "#0077C0"
+      },
+      "paletteEntries": {
+        "tile": 5,
+        "detail": 6
+      }
+    },
+    {
+      "id": "workplace",
+      "name": "Workplace",
+      "group": "work",
+      "sameDrawingAs": [
+        "wp"
+      ],
+      "shortcode": ":workplace:",
+      "codepoints": {
+        "icon": "U+E122",
+        "iconMono": "U+E022",
+        "lockup": "U+E132",
+        "lockupMono": "U+E032",
+        "badge": "U+E012"
+      },
+      "classes": {
+        "icon": "uef-icon uef-app-workplace",
+        "iconMono": "uef-icon uef-mono uef-app-workplace",
+        "lockup": "uef-icon uef-lockup-workplace",
+        "badge": "uef-icon uef-badge-workplace"
+      },
+      "svg": {
+        "icon": "app-workplace.svg",
+        "lockup": "lockup-workplace.svg",
+        "lockupOnDark": "lockup-workplace-white.svg",
+        "badge": "badge-workplace.svg"
+      },
+      "tileColor": {
+        "group": "#0E7C86",
+        "cool": "#0E7C86",
+        "vivid": "#0E7C86"
+      },
+      "paletteEntries": {
+        "tile": 7,
+        "detail": 8
+      }
+    },
+    {
+      "id": "wp",
+      "name": "WP",
+      "group": "work",
+      "sameDrawingAs": [
+        "workplace"
+      ],
+      "shortcode": ":wp:",
+      "codepoints": {
+        "icon": "U+E123",
+        "iconMono": "U+E023",
+        "lockup": "U+E133",
+        "lockupMono": "U+E033",
+        "badge": "U+E013"
+      },
+      "classes": {
+        "icon": "uef-icon uef-app-wp",
+        "iconMono": "uef-icon uef-mono uef-app-wp",
+        "lockup": "uef-icon uef-lockup-wp",
+        "badge": "uef-icon uef-badge-wp"
+      },
+      "svg": {
+        "icon": "app-wp.svg",
+        "lockup": "lockup-wp.svg",
+        "lockupOnDark": "lockup-wp-white.svg",
+        "badge": "badge-wp.svg"
+      },
+      "tileColor": {
+        "group": "#0E7C86",
+        "cool": "#0E7C86",
+        "vivid": "#0E7C86"
+      },
+      "paletteEntries": {
+        "tile": 7,
+        "detail": 8
+      }
+    },
+    {
+      "id": "dao-tao",
+      "name": "Đào tạo",
+      "group": "study",
+      "sameDrawingAs": [],
+      "shortcode": ":daotao:",
+      "codepoints": {
+        "icon": "U+E124",
+        "iconMono": "U+E024",
+        "lockup": "U+E134",
+        "lockupMono": "U+E034",
+        "badge": "U+E014"
+      },
+      "classes": {
+        "icon": "uef-icon uef-app-dao-tao",
+        "iconMono": "uef-icon uef-mono uef-app-dao-tao",
+        "lockup": "uef-icon uef-lockup-dao-tao",
+        "badge": "uef-icon uef-badge-dao-tao"
+      },
+      "svg": {
+        "icon": "app-dao-tao.svg",
+        "lockup": "lockup-dao-tao.svg",
+        "lockupOnDark": "lockup-dao-tao-white.svg",
+        "badge": "badge-dao-tao.svg"
+      },
+      "tileColor": {
+        "group": "#0077C0",
+        "cool": "#5553B8",
+        "vivid": "#6C4AB3"
+      },
+      "paletteEntries": {
+        "tile": 9,
+        "detail": 10
+      }
+    },
+    {
+      "id": "lms-sdh",
+      "name": "LMS Sau đại học",
+      "group": "study",
+      "sameDrawingAs": [
+        "lms"
+      ],
+      "shortcode": ":lmssdh:",
+      "codepoints": {
+        "icon": "U+E125",
+        "iconMono": "U+E025",
+        "lockup": "U+E135",
+        "lockupMono": "U+E035",
+        "badge": "U+E015"
+      },
+      "classes": {
+        "icon": "uef-icon uef-app-lms-sdh",
+        "iconMono": "uef-icon uef-mono uef-app-lms-sdh",
+        "lockup": "uef-icon uef-lockup-lms-sdh",
+        "badge": "uef-icon uef-badge-lms-sdh"
+      },
+      "svg": {
+        "icon": "app-lms-sdh.svg",
+        "lockup": "lockup-lms-sdh.svg",
+        "lockupOnDark": "lockup-lms-sdh-white.svg",
+        "badge": "badge-lms-sdh.svg"
+      },
+      "tileColor": {
+        "group": "#0077C0",
+        "cool": "#0077C0",
+        "vivid": "#0077C0"
+      },
+      "paletteEntries": {
+        "tile": 5,
+        "detail": 6
+      }
+    },
+    {
+      "id": "thu-vien",
+      "name": "Thư viện",
+      "group": "study",
+      "sameDrawingAs": [],
+      "shortcode": ":thuvien:",
+      "codepoints": {
+        "icon": "U+E126",
+        "iconMono": "U+E026",
+        "lockup": "U+E136",
+        "lockupMono": "U+E036",
+        "badge": "U+E016"
+      },
+      "classes": {
+        "icon": "uef-icon uef-app-thu-vien",
+        "iconMono": "uef-icon uef-mono uef-app-thu-vien",
+        "lockup": "uef-icon uef-lockup-thu-vien",
+        "badge": "uef-icon uef-badge-thu-vien"
+      },
+      "svg": {
+        "icon": "app-thu-vien.svg",
+        "lockup": "lockup-thu-vien.svg",
+        "lockupOnDark": "lockup-thu-vien-white.svg",
+        "badge": "badge-thu-vien.svg"
+      },
+      "tileColor": {
+        "group": "#0077C0",
+        "cool": "#7A46A5",
+        "vivid": "#A65C12"
+      },
+      "paletteEntries": {
+        "tile": 11,
+        "detail": 12
+      }
+    },
+    {
+      "id": "email",
+      "name": "Email",
+      "group": "work",
+      "sameDrawingAs": [],
+      "shortcode": ":email:",
+      "codepoints": {
+        "icon": "U+E127",
+        "iconMono": "U+E027",
+        "lockup": "U+E137",
+        "lockupMono": "U+E037",
+        "badge": "U+E017"
+      },
+      "classes": {
+        "icon": "uef-icon uef-app-email",
+        "iconMono": "uef-icon uef-mono uef-app-email",
+        "lockup": "uef-icon uef-lockup-email",
+        "badge": "uef-icon uef-badge-email"
+      },
+      "svg": {
+        "icon": "app-email.svg",
+        "lockup": "lockup-email.svg",
+        "lockupOnDark": "lockup-email-white.svg",
+        "badge": "badge-email.svg"
+      },
+      "tileColor": {
+        "group": "#0E7C86",
+        "cool": "#0A7DA1",
+        "vivid": "#B2385F"
+      },
+      "paletteEntries": {
+        "tile": 13,
+        "detail": 14
+      }
+    },
+    {
+      "id": "eoffice",
+      "name": "eOffice",
+      "group": "work",
+      "sameDrawingAs": [],
+      "shortcode": ":eoffice:",
+      "codepoints": {
+        "icon": "U+E128",
+        "iconMono": "U+E028",
+        "lockup": "U+E138",
+        "lockupMono": "U+E038",
+        "badge": "U+E018"
+      },
+      "classes": {
+        "icon": "uef-icon uef-app-eoffice",
+        "iconMono": "uef-icon uef-mono uef-app-eoffice",
+        "lockup": "uef-icon uef-lockup-eoffice",
+        "badge": "uef-icon uef-badge-eoffice"
+      },
+      "svg": {
+        "icon": "app-eoffice.svg",
+        "lockup": "lockup-eoffice.svg",
+        "lockupOnDark": "lockup-eoffice-white.svg",
+        "badge": "badge-eoffice.svg"
+      },
+      "tileColor": {
+        "group": "#0E7C86",
+        "cool": "#277A55",
+        "vivid": "#2C7F44"
+      },
+      "paletteEntries": {
+        "tile": 15,
+        "detail": 16
+      }
+    },
+    {
+      "id": "sso",
+      "name": "SSO",
+      "group": "account",
+      "sameDrawingAs": [
+        "uef-id"
+      ],
+      "shortcode": ":sso:",
+      "codepoints": {
+        "icon": "U+E129",
+        "iconMono": "U+E029",
+        "lockup": "U+E139",
+        "lockupMono": "U+E039",
+        "badge": "U+E019"
+      },
+      "classes": {
+        "icon": "uef-icon uef-app-sso",
+        "iconMono": "uef-icon uef-mono uef-app-sso",
+        "lockup": "uef-icon uef-lockup-sso",
+        "badge": "uef-icon uef-badge-sso"
+      },
+      "svg": {
+        "icon": "app-sso.svg",
+        "lockup": "lockup-sso.svg",
+        "lockupOnDark": "lockup-sso-white.svg",
+        "badge": "badge-sso.svg"
+      },
+      "tileColor": {
+        "group": "#0A3D73",
+        "cool": "#0A3D73",
+        "vivid": "#0A3D73"
+      },
+      "paletteEntries": {
+        "tile": 3,
+        "detail": 4
+      }
+    },
+    {
+      "id": "help",
+      "name": "Help",
+      "group": "account",
+      "sameDrawingAs": [],
+      "shortcode": ":help:",
+      "codepoints": {
+        "icon": "U+E12A",
+        "iconMono": "U+E02A",
+        "lockup": "U+E13A",
+        "lockupMono": "U+E03A",
+        "badge": "U+E01A"
+      },
+      "classes": {
+        "icon": "uef-icon uef-app-help",
+        "iconMono": "uef-icon uef-mono uef-app-help",
+        "lockup": "uef-icon uef-lockup-help",
+        "badge": "uef-icon uef-badge-help"
+      },
+      "svg": {
+        "icon": "app-help.svg",
+        "lockup": "lockup-help.svg",
+        "lockupOnDark": "lockup-help-white.svg",
+        "badge": "badge-help.svg"
+      },
+      "tileColor": {
+        "group": "#0A3D73",
+        "cool": "#4F5F74",
+        "vivid": "#4F5F74"
+      },
+      "paletteEntries": {
+        "tile": 17,
+        "detail": 18
+      }
+    }
+  ]
+}
