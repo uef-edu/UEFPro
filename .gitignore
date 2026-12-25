@@ -6,3 +6,4 @@ sources/instance_ufos/
 sources/.DS_Store
 env/
 .DS_Store
+__pycache__/

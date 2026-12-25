@@ -1,6 +1,6 @@
 # Đánh giá: đưa logo UEF và tên sản phẩm (UEF ID, LMS, Workplace) vào font
 
-> **Cập nhật:** đã có logo vector và đã làm prototype theo Cách B (font phụ `UEF Pro Icons`, xem README). Phần dưới là đánh giá ban đầu.
+> **Cập nhật:** đã có logo vector và đã làm prototype theo Cách B (font phụ `UEF Pro Icons`, xem README). Từ bản 1.100, font dùng logo mới và COLRv0. Phần dưới là đánh giá ban đầu.
 
 ## Kết luận nhanh
 
