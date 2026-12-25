@@ -1,0 +1,16 @@
+UEF Pro Icons {{ICONS_VERSION}}: logo UEF và icon ứng dụng
+
+UEFProIcons-Regular.ttf   font logo và icon
+SVG                       logo, và icon theo bảng màu mặc định
+SVG/cool, SVG/vivid       cùng bộ icon ở hai bảng màu khác
+
+Trong Figma, Adobe và Office hãy dùng file SVG. Font icon chưa được thử trong các phần mềm này.
+
+Trước khi dùng
+- Logo không kèm tên trường (uef-mark-color.svg) chưa được phòng Truyền thông xác nhận. Hãy dùng uef-vi-color.svg hoặc uef-en-color.svg.
+- Trên nền tối hoặc hoa văn, dùng logo có khung trắng: uef-vi-panel.svg hoặc uef-en-panel.svg.
+- Bộ icon là đề xuất thiết kế, chưa thuộc bộ nhận diện chính thức của trường.
+- LMS và LMS Sau đại học, Workplace và WP, UEF ID và SSO dùng chung hình, nên luôn để tên cạnh icon.
+
+Hướng dẫn đầy đủ:
+https://github.com/uef-edu/UEFPro/blob/main/documentation/UEF-ICONS-GUIDE.md

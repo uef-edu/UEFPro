@@ -153,6 +153,25 @@ Logo mặc định dùng đỏ `#ED1C24` theo file logo gốc. Muốn dùng đ�
 
 Build lại: chạy lần lượt `icons/build_icons.py`, `icons/export_svgs.py`, `icons/export_web.py` (cần `fonttools`, `brotli` và `skia-pathops`); chi tiết trong [AGENTS.md](AGENTS.md). Nguồn logo ở [icons/svg](icons/svg). Logo UEF là nhãn hiệu của UEF; chỉ dùng theo quy định nhận diện thương hiệu của trường.
 
+## Phát hành
+
+Hai gói tải về trên [trang Releases](https://github.com/uef-edu/UEFPro/releases) được đóng bằng [release/package.py](release/package.py). Script chỉ lấy file đã commit, và chỉ cần git cùng Python 3.9 trở lên.
+
+1. Thêm mục `## 1.3.0` (số phiên bản mới) vào [CHANGELOG.md](documentation/CHANGELOG.md) rồi merge vào `main`.
+2. Đóng gói từ `main`. Script dừng nếu changelog chưa có số phiên bản đó.
+   ```
+   git fetch origin
+   python3 release/package.py 1.3.0 --ref origin/main
+   ```
+3. Giải nén hai file zip trong `dist/` và dùng thử.
+4. Tạo bản nháp trên GitHub, xem lại rồi mới công khai:
+   ```
+   gh release create v1.3.0 dist/UEFPro-1.3.0-*.zip --draft --target "$(git rev-parse origin/main)" --title "UEF Pro Font 1.3.0" --notes-file ghi-chu.md
+   gh release edit v1.3.0 --draft=false --latest
+   ```
+
+Hai file chỉ có trong gói tải về cũng nằm ở [release/](release): `DOC-TRUOC.txt` của gói desktop và `uef-pro.css` của gói web.
+
 ## Tài liệu
 
 - [Hướng dẫn dùng UEF Pro Icons cho dev, designer và AI agent](documentation/UEF-ICONS-GUIDE.md)
