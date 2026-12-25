@@ -1,6 +1,8 @@
 # Changelog
 
-## UEF Pro Icons 1.100 (chưa phát hành)
+## 1.2.0
+
+Cập nhật UEF Pro Icons lên 1.100. Font chữ UEF Pro không đổi so với 1.1.0.
 
 - Thay logo cũ (chữ UEF có chân) bằng logo mới, lấy từ file vector gốc. Mã U+E000–E002 và U+E100–E102 giữ nguyên nhưng hiển thị logo mới.
 - Thêm logo chữ UEF bo góc và góc vuông (U+E003, U+E004).
@@ -13,6 +15,7 @@
 - Dòng chữ của font căn giữa theo icon, nên icon không còn nằm cao hơn chữ bên cạnh trong nút, thẻ và menu.
 - Chuyển màu từ COLRv1 sang COLRv0; thêm bảng màu 1 với đỏ #EA0000 cho logo.
 - Tên glyph đổi gạch nối thành gạch dưới; UPM đổi từ 1000 thành 4000 (cỡ hiển thị không đổi).
+- Gói desktop có thêm bộ SVG. Gói web có thêm `uef-icons.css`, được `uef-pro.css` nạp sẵn.
 
 ## 1.1.0
 
