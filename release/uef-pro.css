@@ -1,0 +1,20 @@
+@charset "UTF-8";
+/* UEF Pro {{VERSION}} - variable font (khuyên dùng) */
+/* Logo và icon ứng dụng UEF: font "UEF Pro Icons" cùng các class như uef-icon uef-app-lms */
+@import url("icons/uef-icons.css");
+
+@font-face {
+  font-family: "UEF Pro";
+  src: url("fonts/UEFPro[wght].woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "UEF Pro";
+  src: url("fonts/UEFPro-Italic[wght].woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+body { font-family: "UEF Pro", system-ui, sans-serif; }

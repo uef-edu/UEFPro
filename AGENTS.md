@@ -42,3 +42,10 @@ Hình trong `README.md` và hướng dẫn phải dùng địa chỉ đầy đ�
 ## Sửa font chữ UEF Pro
 
 Xem phần "Build font" trong [README.md](README.md). CI chỉ kiểm tra font chữ, không kiểm tra font icon.
+
+## Phát hành
+
+Làm theo phần "Phát hành" trong [README.md](README.md). Hai việc dễ quên:
+
+- `release/DOC-TRUOC.txt` nhắc lại các cảnh báo về logo và icon trong `README.md` và hướng dẫn. Sửa một nơi thì sửa cả ba.
+- Thêm hoặc đổi tên thư mục trong `fonts/` thì sửa cả danh sách file trong `release/package.py`.
